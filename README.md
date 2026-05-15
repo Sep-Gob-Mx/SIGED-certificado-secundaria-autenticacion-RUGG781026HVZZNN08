@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-RUGG781026HVZZNN08
+RUGG781026HVZZNN08
